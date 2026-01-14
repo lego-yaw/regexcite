@@ -2,7 +2,7 @@ Package: regexcite
 Title: String manipulation package
 Version: 0.0.0.9000
 Authors@R: 
-    person("Bright", "Amenu", , "amenubright2@gmail.com, role = c("aut", "cre")
+    person("Bright", "Amenu", , "amenubright2@gmail.com, role = "aut"
 Description: What the package does (one paragraph).
 License: MIT + file LICENSE
 Encoding: UTF-8
